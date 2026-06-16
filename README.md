@@ -327,10 +327,4 @@ web: gunicorn app:app
 
 ---
 
-## License
 
-MIT — free for personal and educational use.
-
----
-
-*Built with ❤️ for the CodeAlpha AI/ML Internship Portfolio*
